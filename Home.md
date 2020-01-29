@@ -1,6 +1,6 @@
 # Isaac's Tech Journal
 ## Course Journal
-* [[SEC-335]]
+* [[SEC-335-S20]]
 * [[SYS255-F19]]
 * [[SEC440-F19]]
 ***
